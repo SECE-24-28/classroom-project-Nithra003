@@ -1,0 +1,11 @@
+table{background-color:blue ;
+}
+th{
+    background-color: yellow;
+}
+td{
+    background-color: bisque;
+}
+.t1,.t2,.t3{
+    background-color: rgb(42, 165, 58);
+}

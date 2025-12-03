@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<!-- <body>
+     
+
+     <div class="m-0 p-4 bg-blue-900 font-bold rounded-sm ">
+  <h1 class="text-white">My Website</h1>
+  <h4 class="text-end overflow-auto whitespace-pre">Home    about    <button class="text-white">login</button>
+</h4>
+     </div>
+    <h1 class="font-bold m-center">Welcome to Our Website</h1>
+</bod> -->
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-b from-pink-500 to-blue-600">
+
+  <div class="bg-white w-full max-w-sm p-8 rounded-xl shadow-lg">
+    <h2 class="text-2xl font-bold text-center mb-6">LOGIN</h2>
+
+    <!-- Email -->
+    <div class="mb-4">
+      <input
+        type="email"
+        placeholder="Email"
+        class="w-full p-3 pl-10 border rounded-md focus:ring-2 focus:ring-pink-400 outline-none bg-gray-100"
+      />
+    </div>
+
+    <!-- Password -->
+    <div class="mb-4">
+      <input
+        type="password"
+        placeholder="Password"
+        class="w-full p-3 pl-10 border rounded-md focus:ring-2 focus:ring-pink-400 outline-none bg-gray-100"
+      />
+    </div>
+
+    <!-- Remember me -->
+    <div class="flex items-center mb-4">
+      <input type="checkbox" class="mr-2 text-pink-600" />
+      <label>Remember me</label>
+    </div>
+
+    <!-- Login Button -->
+    <button class="w-full bg-pink-600 hover:bg-pink-700 text-white py-3 rounded-md font-semibold">
+      LOGIN
+    </button>
+
+    <!-- Divider -->
+    <p class="text-center my-4 text-gray-500">Or login with</p>
+
+    <!-- Social Login -->
+    <div class="flex justify-center gap-4 mb-4">
+      <button class="flex items-center gap-2 border px-4 py-2 rounded-md hover:bg-gray-50">
+        <img src="https://www.svgrepo.com/show/134231/facebook.svg" class="w-5" />
+        Facebook
+      </button>
+
+      <button class="flex items-center gap-2 border px-4 py-2 rounded-md hover:bg-gray-50">
+        <img src="https://www.svgrepo.com/show/355037/google.svg" class="w-5" />
+        Google
+      </button>
+    </div>
+
+    <!-- Sign Up -->
+    <p class="text-center text-sm text-gray-600">
+      Not a member?
+      <a href="#" class="text-pink-600 font-semibold">Sign up now</a>
+    </p>
+
+  </div>
+</body>
+</html>
