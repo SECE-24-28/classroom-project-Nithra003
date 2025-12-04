@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn{
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+<!-- id must be unique -->
+    <!-- <p id="Demo"></p>
+    <p id="Demo1"></p> -->
+    <!-- <script>
+        // i is a span tag used for italic
+        // innerHTML and innerText both do same work but innerText only do print
+        document.getElementById("Demo").innerHTML="<i>Welcome<i>"
+        document.getElementById("Demo1").innerText="<i>Hi...Hello!</i>"
+    </script> -->
+    <!-- <p id="Demo"></p>
+    <button class="btn">click</button>
+    <button class="btn">Submit</button> -->
+
+
+    
+    <p id="title" >hello</p>
+    <button onclick="changetext()">click me</button>
+
+    <script>
+        function changetext(){
+            document.getElementById("title").innerHTML="Welcome";
+        }
+    </script>
+</body>
+</html>

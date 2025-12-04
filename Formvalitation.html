@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #message{
+
+        }
+    </style>
+</head>
+<body>
+    <form id="myform">
+        <h1>Simple form</h1>
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Name">
+        <br/><br/>
+        <label>Email:</label>
+        <input type="text" id="email" placeholder="Email">
+        <br/><br/>
+        <button id="submit">Submit</button>
+        <script>
+            const form =document.getElementById("myform");
+            const message=document.getElementById("message");
+            form.addEventListener("submit",function(e){
+                e.preventDefault();//prevent from page refreshing
+                const name=document.getElementById("name").value.trim();
+                const email=document.getElementById("email").value.trim();
+                 if(name===""){
+                message.style.color="red";
+                message.innerText="Name cannot be empty!";
+            }
+            else if(email===""){
+                message.style.color="red";
+                message.innerText="Email cannot be empty!";
+                
+            }else if(!email.includes("@")){
+                message.style.color="red";
+                 message.innerText="please enter valid email!";
+
+            }else{
+                message.style.color="green";
+                 message.innerText="Thank you!";
+            }
+
+            })
+           
+        </script>
+
+    </form>
+</body>
+</html>
