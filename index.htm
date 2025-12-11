@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Genartor</title>
+     <style>
+        body{
+            background-color: rgb(227, 226, 226);
+        
+            
+             padding: auto;
+        
+           border-radius: 50%;
+             align-items: center;
+            display: flex;
+            justify-content: center;
+            margin: 20%;
+          
+        }
+        
+
+        .card{
+            background-color: aliceblue;
+            padding: 10%;
+            border-radius: 8px;
+           height: 400px;
+           width: 300px;
+           box-shadow: 0 4px 10px rgba(128, 128, 128, 0.5);
+        }
+        
+        
+        
+        .rng{
+            background-color: green;
+            border: 2px;
+            border-color: aliceblue;
+            text-shadow:aliceblue;
+            text-emphasis-color: rgb(5, 5, 224);
+            border-radius: 0px;
+           color: bisque;
+            align-items: center;
+            height: 40px;
+            width: 200px;
+
+        }
+        
+        .card{
+            text-align: center;
+        }
+
+        .reset{
+            background-color: red;
+            border-color: bisque;
+            font-family: white;
+           color: bisque;
+            text-align: center;
+            height: 40px;
+            width: 100px;
+            cursor: pointer;
+           
+        }
+    </style>  
+</head>
+<body>
+    <div class="card">
+        <h1>Random Number Genartor</h1><br>
+        <div class="row">
+            <label for="minimum">Minimum</label>
+            <input type="number" id="min">
+
+        </div><br>
+
+        <div class="row">
+            <label for="maximum">Maximum</label>
+            <input type="number" id="max">
+        </div><br>
+        <button class="rng" id="btn">Generate Random Number </button><br><br>
+        <div  id="result">Click the button to generate</div><br>
+        <button class="reset" id="reset"  >reset</button>
+        
+    </div>
+    
+    <script>
+        const minInput=document.getElementById("min");
+        const maxInput=document.getElementById("max");
+       const resultBox = document.getElementById("result");
+        document.getElementById("btn").addEventListener("click", function () {
+        let min = parseInt(minInput.value);
+        let max = parseInt(maxInput.value);
+
+        if (isNaN(min) || isNaN(max) || min > max) {
+            resultBox.textContent = "Invalid range!";
+            return;
+        }
+
+            let randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
+        resultBox.textContent = "Random Number: " + randomNum;
+    });
+
+    document.getElementById("reset").addEventListener("click", function () {
+        minInput.value = "";
+        maxInput.value = "";
+        resultBox.textContent = "Click the button to generate";
+    })
+
+    </script>
+
+
+
+
+
+</body>
+</html>

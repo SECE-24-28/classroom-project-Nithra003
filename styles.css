@@ -3,6 +3,7 @@
     padding:0;
     box-sizing: border-box;
     font-family:sans-serif ;
+    
 }
 
 body{
@@ -11,7 +12,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(to right bottom,#ff6b6b,#4ecdc4);
+    background: linear-gradient(to right bottom,#130e79,#4ecd56);
     color:#fff;
     font-weight: 600;
 }
@@ -23,7 +24,10 @@ body{
     display: flex;
     flex-direction: column;
     background:transparent;
-    box-shadow:4px 4px 4px #909090,8px 8px 0px #575757
+    box-shadow:4px 8px 4px  #909090,8px 8px 0px #575757
+}
+.card{
+    background-color: #6d1111;
 }
 
 .container h1{
